@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How-to-Business-AI | AI Agent Workflow Dashboard</title>
+  <meta name="description" content="A beginner-friendly dashboard explaining AI agents for business workflows, prompts, implementation guides, and risk checks." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#top">How-to-Business-AI</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#agents">Agents</a>
+        <a href="#finder">Workflow Finder</a>
+        <a href="#prompts">Prompts</a>
+        <a href="#guides">Guides</a>
+        <a href="#risks">Risks</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-content">
+        <p class="eyebrow">AI workflow education for business beginners</p>
+        <h1>Find the right AI agent for your business workflow.</h1>
+        <p class="hero-text">Explore practical AI agents for research, sales, support, marketing, operations, data analysis, meetings, and HR. Learn what each agent does, where it creates value, and how to start safely.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#agents">Explore agents</a>
+          <a class="button secondary" href="#finder">Find my workflow</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Dashboard preview">
+        <div class="panel-card strong">
+          <span>First AI workflow</span>
+          <strong>Customer email assistant</strong>
+          <small>Low complexity · High time-saving potential</small>
+        </div>
+        <div class="panel-grid">
+          <div><strong>8</strong><span>Agent types</span></div>
+          <div><strong>12</strong><span>Starter prompts</span></div>
+          <div><strong>3</strong><span>Guides</span></div>
+          <div><strong>1</strong><span>Risk checklist</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <div>
+        <p class="eyebrow">What are AI agents?</p>
+        <h2>AI agents are workflow helpers, not magic employees.</h2>
+      </div>
+      <p>An AI agent is a system designed to help complete a task or workflow. In a business context, that could mean drafting emails, summarizing meetings, researching competitors, turning messy notes into action plans, or preparing reports. The best first use cases are repetitive, low-risk, and easy for a human to review.</p>
+    </section>
+
+    <section id="agents" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Agent dashboard</p>
+        <h2>Choose an agent by business function</h2>
+        <p>Each card shows what the agent does, its best first use case, an example workflow, and the main risk to watch.</p>
+      </div>
+      <div class="cards" id="agentCards"></div>
+    </section>
+
+    <section id="finder" class="section finder">
+      <div class="section-heading">
+        <p class="eyebrow">Workflow finder</p>
+        <h2>Find your first AI workflow</h2>
+        <p>Select a business area and get a simple recommendation.</p>
+      </div>
+      <div class="finder-layout">
+        <div class="finder-buttons" id="workflowButtons"></div>
+        <article class="recommendation" id="recommendation">
+          <p class="eyebrow">Recommended starting point</p>
+          <h3>Choose a business area</h3>
+          <p>Your recommendation will appear here with a first workflow, useful prompt, and risk note.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="prompts" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Prompt library</p>
+        <h2>Copy-ready prompts for business workflows</h2>
+        <p>Use these as starting points and adapt them to your own context.</p>
+      </div>
+      <div class="prompt-grid" id="promptGrid"></div>
+    </section>
+
+    <section id="guides" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Implementation guides</p>
+        <h2>Three simple ways to start</h2>
+        <p>Pick one workflow, test it manually, then decide whether to automate more later.</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>Customer support replies</h3>
+          <ol>
+            <li>Collect 10 repeated customer questions.</li>
+            <li>Create approved answer examples.</li>
+            <li>Ask AI to draft replies based on those examples.</li>
+            <li>Review every answer before sending.</li>
+            <li>Track time saved and quality issues.</li>
+          </ol>
+        </article>
+        <article class="guide-card">
+          <h3>Sales outreach drafts</h3>
+          <ol>
+            <li>Define your ideal customer.</li>
+            <li>List the pain points your offer solves.</li>
+            <li>Ask AI to draft three outreach versions.</li>
+            <li>Edit for accuracy and personal tone.</li>
+            <li>Measure replies and improve the prompt.</li>
+          </ol>
+        </article>
+        <article class="guide-card">
+          <h3>Weekly reporting</h3>
+          <ol>
+            <li>Choose the numbers or notes you review weekly.</li>
+            <li>Paste anonymized data or summaries into AI.</li>
+            <li>Ask for trends, risks, and next actions.</li>
+            <li>Check all numbers manually.</li>
+            <li>Turn the output into a short management update.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section id="risks" class="section risk-section">
+      <div class="section-heading">
+        <p class="eyebrow">Risk checklist</p>
+        <h2>Use AI like a business tool, not an autopilot</h2>
+      </div>
+      <div class="risk-list">
+        <label><input type="checkbox" /> Is the task low-risk enough for a first AI experiment?</label>
+        <label><input type="checkbox" /> Can a human review the output before it is used?</label>
+        <label><input type="checkbox" /> Have you removed sensitive personal or client data?</label>
+        <label><input type="checkbox" /> Can you clearly measure whether the workflow saves time or improves quality?</label>
+        <label><input type="checkbox" /> Do you know what the AI is not allowed to decide?</label>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>How-to-Business-AI · Built as an AI-created website prototype for learning AI implementation.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
